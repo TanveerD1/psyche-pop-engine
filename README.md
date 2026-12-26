@@ -4,9 +4,22 @@
 ![Core: C99](https://img.shields.io/badge/Core-Pure%20C99-00599C.svg)
 ![Release: v1.1.0](https://img.shields.io/badge/Release-v1.1.0-10b981.svg)
 
-An open-source, empirically calibrated NPC cognitive and crowd-behavior engine written in pure C99. Drop it into Unity, Godot, Unreal, or Python to simulate 5,000+ psychologically grounded NPCs in under **0.10 ms per tick** on a single CPU thread, with zero LLMs, zero external runtime dependencies, and zero heap allocations during simulation ticks.
+`psyche-pop-engine` is a tiny, zero-LLM C99 psychology and crowd brain for video game NPCs. It ships with a 7.08 KB calibrated parameter pack and simulates 5,000 NPCs in 0.015 ms per 60 Hz frame on a single CPU thread with zero per-tick heap allocations, ready to drop into Unity, Godot, Unreal, or Python.
 
 ![psyche-pop-engine live crowd contagion demo](docs/assets/contagion_demo.gif)
+
+### What It Does
+- **Personality and moods:** Generates correlated Big Five traits per archetype and updates continuous Pleasure, Arousal, and Dominance states over time.
+- **Trust and memory:** Tracks each NPC's belief about the player as a Dirichlet distribution, with emotional spikes fading slower than minor events.
+- **Crowd panic and gossip:** Spreads panic, outrage, and sharp reputation shifts across nearby same-faction neighbors in linear `O(N)` time, then calms back down.
+- **Zero-LLM bark routing:** Pairs cleanly with the optional 2.28 KB int8 ONNX micro-bark router to pick pre-written RPG lines in ~18 microseconds.
+
+### Where It Fits
+- **Open-world RPGs:** Towns where crimes, gifts, and rumors ripple across civilians, guards, merchants, and outlaws.
+- **Stealth games:** Guard suspicion, dwell cooldowns, and alert states that react to witnessed threats and word of mouth.
+- **City builders and colony sims:** Thousands of autonomous agents with circadian moods and stable CPU cost.
+- **Handheld and indie games:** Ships as a 120.5 KB C99 library with no heavy dependencies or GPU requirements.
+- **Behavioral crowd simulations:** Seed-deterministic runs and bit-exact binary save/load snapshots for repeatable experiments.
 
 Author: Tanveer (`TanveerD1`)  
 License: MIT

@@ -1,0 +1,125 @@
+{
+  "pack_file": "default_human_prior.bin",
+  "total_bytes": 7252,
+  "payload_bytes": 7188,
+  "payload_crc32": "0x34DD9BD9",
+  "flags": 4,
+  "build_timestamp_utc": 1798289814,
+  "datasets": {
+    "big5": {
+      "source": "openpsychometrics_ipip_ffm_real:https://openpsychometrics.org/_rawdata/IPIP-FFM-data-8Nov2018.zip",
+      "is_fallback": false,
+      "n_samples": 50000,
+      "ledoit_wolf_shrinkage": 0.000988
+    },
+    "emobank": {
+      "source": "julielab_emobank_real:https://raw.githubusercontent.com/JULIELab/EmoBank/master/corpus/emobank.csv",
+      "is_fallback": false,
+      "n_samples": 10062
+    },
+    "esm_social": {
+      "source": "literature_calibrated_esm_kuppens2010_oravecz2011_berg1995",
+      "is_fallback": true,
+      "note": "Longitudinal ESM panel & iterated Trust Game anchored to Kuppens et al. (2010), Oravecz et al. (2011), and Berg et al. (1995)."
+    }
+  },
+  "bayesian_ou": {
+    "sampler_backend": "pymc_nuts_numba",
+    "max_rhat": 1.00262,
+    "min_ess": 497.8,
+    "divergences": 0,
+    "converged_rhat_lt_1_05": true
+  },
+  "io_hmm": {
+    "holdout_log_likelihood": -0.8621,
+    "static_markov_log_likelihood": -1.1297,
+    "min_diagonal_hysteresis": 1.8
+  },
+  "hawkes_contagion": {
+    "spectral_radius": 0.75508,
+    "spectral_radius_cap": 0.85,
+    "subcritical_gate_passed": true,
+    "decay_beta": [
+      0.6,
+      0.6
+    ],
+    "ref_neighbor_density": 3.5
+  },
+  "ppc_validation": {
+    "acf_rmse": 0.1063,
+    "acf_by_dimension": {
+      "pleasure": {
+        "lag_1h": {
+          "target": 0.58,
+          "simulated": 0.4638
+        },
+        "lag_4h": {
+          "target": 0.22,
+          "simulated": 0.0507
+        },
+        "lag_24h": {
+          "target": 0.06,
+          "simulated": -0.006
+        }
+      },
+      "arousal": {
+        "lag_1h": {
+          "target": 0.52,
+          "simulated": 0.4768
+        },
+        "lag_4h": {
+          "target": 0.17,
+          "simulated": 0.0659
+        },
+        "lag_24h": {
+          "target": 0.04,
+          "simulated": 0.0056
+        }
+      },
+      "dominance": {
+        "lag_1h": {
+          "target": 0.56,
+          "simulated": 0.4537
+        },
+        "lag_4h": {
+          "target": 0.2,
+          "simulated": 0.0353
+        },
+        "lag_24h": {
+          "target": 0.05,
+          "simulated": -0.0029
+        }
+      }
+    },
+    "hawkes_peak_sum": 2.1,
+    "hawkes_final_sum_30s": 0.0275,
+    "hawkes_subsided": true
+  },
+  "model_comparison": {
+    "hierarchical_ou": {
+      "elpd_loo": 1670.0,
+      "p_loo": 119.4,
+      "elpd_diff": 0.0,
+      "se": 43.0,
+      "weight": 1.0,
+      "elpd_waic": 1672.464,
+      "p_waic": 118.73,
+      "waic": -3344.928,
+      "se_waic": 86.038
+    },
+    "naive_static": {
+      "elpd_loo": -1120.0,
+      "p_loo": 5.9,
+      "elpd_diff": -2800.0,
+      "se": 41.0,
+      "weight": 0.0,
+      "elpd_waic": -1123.354,
+      "p_waic": 5.86,
+      "waic": 2246.708,
+      "se_waic": 81.323
+    },
+    "n_observations": 3600,
+    "ou_loo_summary": "1671.7642889210097",
+    "static_loo_summary": "-1123.3746249253745"
+  }
+}

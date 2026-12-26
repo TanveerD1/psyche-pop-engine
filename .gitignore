@@ -1,0 +1,31 @@
+# Virtual environments & local scratch
+.venv/
+venv/
+scratch/
+zig-global/
+zig-local/
+
+# Python / Jupyter caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Native build intermediates (keep psyche.dll for release/quickstart)
+runtime_core/build/*.obj
+runtime_core/build/*.lib
+runtime_core/build/*.exp
+runtime_core/build/*.exe
+runtime_core/build/*.pdb
+
+# Raw & cached offline calibration datasets
+offline_calibration/datasets/raw/
+offline_calibration/datasets/cache/
+offline_calibration/cache/
+offline_calibration/datasets/*.csv
+offline_calibration/datasets/*.zip
+offline_calibration/datasets/*.tsv
+
+# OS noise
+.DS_Store
+Thumbs.db

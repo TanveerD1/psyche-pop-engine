@@ -1,0 +1,226 @@
+[
+  {
+    "id": 0,
+    "archetype": 0,
+    "state": 0,
+    "trust_mode": "neutral",
+    "text": "Quiet morning in the square. Good weather for errands."
+  },
+  {
+    "id": 1,
+    "archetype": 0,
+    "state": 0,
+    "trust_mode": "coop",
+    "text": "Always glad to see a friendly face around town."
+  },
+  {
+    "id": 2,
+    "archetype": 0,
+    "state": 1,
+    "trust_mode": "decep",
+    "text": "Wait a second... did you hear that down the alley?"
+  },
+  {
+    "id": 3,
+    "archetype": 0,
+    "state": 1,
+    "trust_mode": "hostile",
+    "text": "Keep your distance, stranger. Nobody wants trouble here."
+  },
+  {
+    "id": 4,
+    "archetype": 0,
+    "state": 2,
+    "trust_mode": "hostile",
+    "text": "Help! Run for the gate!"
+  },
+  {
+    "id": 5,
+    "archetype": 0,
+    "state": 2,
+    "trust_mode": "neutral",
+    "text": "Get out of the way, something just blew up!"
+  },
+  {
+    "id": 6,
+    "archetype": 0,
+    "state": 3,
+    "trust_mode": "hostile",
+    "text": "Enough! Back off before I call the watch!"
+  },
+  {
+    "id": 7,
+    "archetype": 0,
+    "state": 4,
+    "trust_mode": "coop",
+    "text": "That was kind of you. The whole market talks well of you."
+  },
+  {
+    "id": 8,
+    "archetype": 1,
+    "state": 0,
+    "trust_mode": "neutral",
+    "text": "Keep it moving, citizen. The watch is on duty."
+  },
+  {
+    "id": 9,
+    "archetype": 1,
+    "state": 0,
+    "trust_mode": "coop",
+    "text": "Carry on. Good to have reliable folk in the ward."
+  },
+  {
+    "id": 10,
+    "archetype": 1,
+    "state": 1,
+    "trust_mode": "decep",
+    "text": "Hold on. Your story doesn't line up. Let me see your pack."
+  },
+  {
+    "id": 11,
+    "archetype": 1,
+    "state": 1,
+    "trust_mode": "hostile",
+    "text": "Eyes on the stranger. Something's off about this one."
+  },
+  {
+    "id": 12,
+    "archetype": 1,
+    "state": 2,
+    "trust_mode": "hostile",
+    "text": "Fall back and regroup at the barricade!"
+  },
+  {
+    "id": 13,
+    "archetype": 1,
+    "state": 2,
+    "trust_mode": "neutral",
+    "text": "Clear the square! Fall back!"
+  },
+  {
+    "id": 14,
+    "archetype": 1,
+    "state": 3,
+    "trust_mode": "hostile",
+    "text": "Drop your weapon now or you'll answer to the captain!"
+  },
+  {
+    "id": 15,
+    "archetype": 1,
+    "state": 4,
+    "trust_mode": "coop",
+    "text": "Appreciate the tip. We won't forget it."
+  },
+  {
+    "id": 16,
+    "archetype": 2,
+    "state": 0,
+    "trust_mode": "neutral",
+    "text": "Fresh spices, fine cloth. Take a look if you have coin."
+  },
+  {
+    "id": 17,
+    "archetype": 2,
+    "state": 0,
+    "trust_mode": "coop",
+    "text": "Ah, my favorite customer! Let me show you the good stock."
+  },
+  {
+    "id": 18,
+    "archetype": 2,
+    "state": 1,
+    "trust_mode": "decep",
+    "text": "Watch your hands near the display, friend."
+  },
+  {
+    "id": 19,
+    "archetype": 2,
+    "state": 1,
+    "trust_mode": "hostile",
+    "text": "If you're here to rob me, the guards are ten paces away."
+  },
+  {
+    "id": 20,
+    "archetype": 2,
+    "state": 2,
+    "trust_mode": "hostile",
+    "text": "Forget the stall, save yourselves!"
+  },
+  {
+    "id": 21,
+    "archetype": 2,
+    "state": 2,
+    "trust_mode": "neutral",
+    "text": "My wares! Somebody stop the chaos!"
+  },
+  {
+    "id": 22,
+    "archetype": 2,
+    "state": 3,
+    "trust_mode": "hostile",
+    "text": "Get out of my shop right now and don't come back!"
+  },
+  {
+    "id": 23,
+    "archetype": 2,
+    "state": 4,
+    "trust_mode": "coop",
+    "text": "Take a small discount. Honest traders look after each other."
+  },
+  {
+    "id": 24,
+    "archetype": 3,
+    "state": 0,
+    "trust_mode": "neutral",
+    "text": "Keep walking and nobody gets hurt."
+  },
+  {
+    "id": 25,
+    "archetype": 3,
+    "state": 0,
+    "trust_mode": "coop",
+    "text": "You're alright. Keep your ears open near the docks."
+  },
+  {
+    "id": 26,
+    "archetype": 3,
+    "state": 1,
+    "trust_mode": "decep",
+    "text": "Smells like a setup. Who sent you?"
+  },
+  {
+    "id": 27,
+    "archetype": 3,
+    "state": 1,
+    "trust_mode": "hostile",
+    "text": "Wrong alley, pal. Turn around while you still can."
+  },
+  {
+    "id": 28,
+    "archetype": 3,
+    "state": 2,
+    "trust_mode": "hostile",
+    "text": "Too many badges! Scatter!"
+  },
+  {
+    "id": 29,
+    "archetype": 3,
+    "state": 2,
+    "trust_mode": "neutral",
+    "text": "Bad night to stick around. Move!"
+  },
+  {
+    "id": 30,
+    "archetype": 3,
+    "state": 3,
+    "trust_mode": "hostile",
+    "text": "Hand it over or we settle this the hard way!"
+  },
+  {
+    "id": 31,
+    "archetype": 3,
+    "state": 4,
+    "trust_mode": "coop",
+    "text": "Nice work. You just earned yourself some street credit."
+  }
+]
